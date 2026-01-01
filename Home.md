@@ -2,4 +2,4 @@
 
 idk what to put here bro im just making this for the recipes
 
-* [Items](url)
+* [Items](https://github.com/SaiyanGonzalez01/Minecraft-Rubystoned/wiki/Items)
